@@ -1,0 +1,41 @@
+# --- OS / Editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Logs ---
+**/*.log
+**/logs/
+**/pids/
+**/*.pid
+**/*.pid.lock
+
+# --- Env (track only examples) ---
+**/.env
+**/.env.*
+!.env.example
+!.env.development.example
+!.env.production.example
+
+# --- Node/Build everywhere (frontend+backend+packages) ---
+**/node_modules/
+**/dist/
+**/build/
+**/.cache/
+**/.vite/
+**/.next/
+**/.nuxt/
+**/.parcel-cache/
+**/.turbo/
+**/coverage/
+**/tmp/
+**/.eslintcache
+**/.tsbuildinfo
+
+# --- Tool/Platform ---
+**/.vercel/
+**/.netlify/
+**/.firebase/
